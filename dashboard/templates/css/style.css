@@ -1,0 +1,54 @@
+/* Pills informativas */
+.info-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  font-weight: 500;
+  color: white;
+  border-radius: 999px;
+  cursor: default;
+  user-select: none;
+  box-shadow: 0 2px 6px rgba(0,0,0,.15);
+}
+
+/* Gradientes suaves */
+.pill-blue {
+  background: linear-gradient(135deg, #1a73e8, #4dabf7);
+}
+
+.pill-yellow {
+  background: linear-gradient(135deg, #f59f00, #ffe066);
+}
+
+.card-gradient-primary {
+  background: linear-gradient(135deg, #1a73e8, #4dabf7);
+  border: none;
+}
+
+.card-gradient-success {
+  background: linear-gradient(135deg, #2b8a3e, #51cf66);
+  border: none;
+}
+
+.card-gradient-danger {
+  background: linear-gradient(135deg, #c92a2a, #ff6b6b);
+  border: none;
+}
+
+.card-gradient-warning {
+  background: linear-gradient(135deg, #f08c00, #ffd43b);
+  color: #212529;
+  border: none;
+}
+
+.card-gradient-secondary {
+  background: linear-gradient(135deg, #495057, #868e96);
+  border: none;
+}
+
+.chart-wrapper {
+  height: 300px;
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
